@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+.env
+
+# OS/editor
+.DS_Store
+*.swp
+.vscode/
+
+# Data & outputs
+raw/
+processed/
+logs/
+checkpoints/
+checkpoints*/
+*.pt
+*.wav
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Misc
+*.log
